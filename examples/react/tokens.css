@@ -1,0 +1,66 @@
+/*
+ * tokens.css — CSS variables generated from tokens/tokens.json
+ *
+ * In a real setup, this file is GENERATED automatically by a build script
+ * (e.g. Style Dictionary) when tokens.json changes. Don't edit by hand.
+ *
+ * For the workshop, we include it directly so participants can see the
+ * full chain: token JSON → CSS variable → component class.
+ */
+
+:root {
+  /* Color — Action */
+  --color-action-primary-bg:    #0066cc;
+  --color-action-primary-fg:    #ffffff;
+  --color-action-primary-hover: #0055aa;
+  --color-action-primary-active:#004488;
+
+  --color-action-secondary-bg:     transparent;
+  --color-action-secondary-fg:     #0066cc;
+  --color-action-secondary-hover:  #e6f0fa;
+  --color-action-secondary-border: #0066cc;
+
+  --color-action-ghost-bg:    transparent;
+  --color-action-ghost-fg:    #0066cc;
+  --color-action-ghost-hover: #f0f6fc;
+
+  /* Color — Feedback */
+  --color-feedback-danger-bg:    #c93030;
+  --color-feedback-danger-fg:    #ffffff;
+  --color-feedback-danger-hover: #a82828;
+
+  /* Color — Text & Bg */
+  --color-text-primary:   #1a1a1a;
+  --color-text-secondary: #555555;
+  --color-text-disabled:  #999999;
+  --color-bg-default:     #ffffff;
+  --color-bg-disabled:    #e8e8e8;
+
+  /* Focus */
+  --color-focus-ring:  #0066cc;
+  --focus-ring-width:  2px;
+  --focus-ring-offset: 2px;
+
+  /* Space */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 12px;
+
+  /* Typography */
+  --font-family-body:   system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-weight-semibold: 600;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+
+  /* Motion */
+  --duration-fast: 150ms;
+}
